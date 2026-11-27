@@ -1,0 +1,41 @@
+
+# Dependencies and build outputs
+node_modules/
+dist/
+coverage/
+.vite/
+bin/
+obj/
+.vs/
+TestResults/
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+appsettings.Development.json
+appsettings.*.local.json
+secrets.json
+*.pfx
+*.p12
+*.pem
+*.key
+
+# Private data
+VerifiedHandoverPhotos/
+uploads/
+private-uploads/
+*.db
+*.sqlite
+*.sqlite3
+*.bak
+*.dump
+
+# Developer and temporary files
+.idea/
+.vscode/
+*.user
+*.suo
+*.log
+.DS_Store
+Thumbs.db

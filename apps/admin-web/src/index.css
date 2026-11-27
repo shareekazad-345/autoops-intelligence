@@ -1,0 +1,116 @@
+
+@import "tailwindcss";
+
+/* ==========================================
+   AUTOOPS INTELLIGENCE
+   ENTERPRISE DESIGN SYSTEM
+========================================== */
+
+@theme {
+  --color-auto-bg: #0B1625;
+  --color-auto-surface: #1E293B;
+  --color-auto-cyan: #22D3EE;
+  --color-auto-muted: #94A3B8;
+  --color-auto-warning: #F59E0B;
+}
+
+/* ==========================================
+   GLOBAL TYPOGRAPHY
+========================================== */
+
+:root {
+  font-family: Inter, ui-sans-serif, system-ui, sans-serif;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ==========================================
+   GLOBAL PAGE STYLING
+========================================== */
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background: #0B1625;
+  color: #F8FAFC;
+}
+
+/* Consistent sizing across elements */
+* {
+  box-sizing: border-box;
+}
+
+/* ==========================================
+   AUTOOPS NAVIGATION SCROLLBAR
+========================================== */
+
+/*
+  Hide the scrollbar inside the navigation
+  panel while keeping scrolling functional.
+*/
+
+.autoops-nav-scroll {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.autoops-nav-scroll::-webkit-scrollbar {
+  display: none;
+}
+
+/* ==========================================
+   ACCESSIBILITY & INTERACTIONS
+========================================== */
+
+/* Visible focus for keyboard navigation */
+button:focus-visible,
+a:focus-visible,
+input:focus-visible {
+  outline: 2px solid #22D3EE;
+  outline-offset: 3px;
+}
+
+/* Respect users who prefer less animation */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+
+
+/* ==========================================
+   AUTOOPS LOGIN - BROWSER AUTOFILL FIX
+========================================== */
+
+/* Prevent browser autofill from overriding
+   our dark input fields */
+
+input:-webkit-autofill,
+input:-webkit-autofill:hover,
+input:-webkit-autofill:focus,
+input:-webkit-autofill:active {
+  -webkit-box-shadow:
+    0 0 0 1000px #142B3E inset !important;
+
+  -webkit-text-fill-color: #F8FAFC !important;
+
+  caret-color: #22D3EE;
+
+  transition:
+    background-color 9999s ease-in-out 0s;
+}
+
+/* Keep input text selection consistent */
+
+input::selection {
+  background: #155E75;
+  color: #FFFFFF;
+}

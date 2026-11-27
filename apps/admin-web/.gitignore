@@ -1,0 +1,50 @@
+
+# Node.js / React
+**/node_modules/
+**/dist/
+**/coverage/
+**/.vite/
+
+# .NET
+**/bin/
+**/obj/
+**/.vs/
+**/TestResults/
+
+# IDE / OS
+.vscode/
+.idea/
+*.user
+*.suo
+.DS_Store
+Thumbs.db
+
+# Environment and credentials
+.env
+.env.*
+!.env.example
+**/appsettings.Development.json
+**/appsettings.*.local.json
+**/secrets.json
+*.pfx
+*.p12
+*.pem
+*.key
+
+# Local databases and backups
+*.db
+*.sqlite
+*.sqlite3
+*.bak
+*.dump
+
+# Logs and temporary files
+*.log
+logs/
+temp/
+tmp/
+
+# Private inspection evidence
+VerifiedHandoverPhotos/
+uploads/
+private-uploads/
